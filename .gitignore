@@ -25,3 +25,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 AI bootcamp -IMP.txt
+
+# error_files
+error_files.txt
+push_error.txt
